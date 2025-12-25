@@ -1,0 +1,11 @@
+tensorflow==2.18.0
+pandas
+dvc
+python-box
+pyYAML
+ensure
+joblib
+types-pyYAML
+flask
+flask_cors
+#-e .
