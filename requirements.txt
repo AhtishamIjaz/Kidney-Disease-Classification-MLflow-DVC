@@ -8,4 +8,6 @@ joblib
 types-pyYAML
 flask
 flask_cors
-#-e .
+mlflow
+dagshub
+-e .

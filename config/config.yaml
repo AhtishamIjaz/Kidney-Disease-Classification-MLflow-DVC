@@ -5,6 +5,7 @@ data_ingestion:
   source_URL: https://drive.google.com/uc?export=download&id=1_8CJiMQDO9RtVZOIFlyOVgkANCu-_oIW
   local_data_file: artifacts/data_ingestion/data.zip
   unzip_dir: artifacts/data_ingestion
+
 prepare_base_model:
   root_dir: artifacts/prepare_base_model
   base_model_path: artifacts/prepare_base_model/base_model.h5
@@ -13,12 +14,11 @@ prepare_base_model:
 training:
   root_dir: artifacts/training
   trained_model_path: artifacts/training/model.h5
-  # ADD THIS LINE: This is the missing link!
   training_data: artifacts/data_ingestion/kidney-ct-scan-image
 
- model_evaluation:
+model_evaluation:
   root_dir: artifacts/model_evaluation
   data_path: artifacts/data_ingestion/kidney-ct-scan-image
   model_path: artifacts/training/model.h5
   all_params: params.yaml
-  mlflow_uri: https://dagshub.com/your-username/your-repo.mlflow 
+  mlflow_uri: https://dagshub.com/ahtishamijaz55/Kidney-Disease-Classification-MLflow-DVC.mlflow
