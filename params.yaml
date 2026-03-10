@@ -2,7 +2,7 @@ AUGMENTATION: True
 IMAGE_SIZE: [224, 224, 3]
 BATCH_SIZE: 16
 INCLUDE_TOP: False
-EPOCHS: 3  # <--- Change this from 1 to 10 or 20
+EPOCHS: 20  # <--- Change this from 1 to 10 or 20
 CLASSES: 2
 WEIGHTS: imagenet
 LEARNING_RATE: 0.01

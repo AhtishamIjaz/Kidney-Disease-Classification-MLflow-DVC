@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = https://dagshub.com/ahtishamijaz55/Kidney-ML-Project.dvc
